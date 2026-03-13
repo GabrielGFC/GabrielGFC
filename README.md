@@ -1,6 +1,6 @@
 <br clear="both">
 
-<img align="right" height="225" src="https://cdn.dribbble.com/userupload/31781479/file/original-189f198efebcca7781eaee4a012adfc1.gif"  />
+<img align="right" height="225" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjR4eWNnN2prYzg3YjBhcnowbnVyMjVtcXFsajN2YzdqY3Zyc2JwNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif"  />
 <h3 align="left">👩‍💻 About Me</h3>
 <p align="left">🙂Gabriel F. de Carvalho<br>📍 Anápolis-GO<br>👷 Working at BAAN<br>🤓 Studying Software Engineering<br>📱  My media:</p>
 <div align="left">
